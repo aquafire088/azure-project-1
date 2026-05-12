@@ -1,0 +1,9 @@
+# VM state files
+.vm-ip
+
+# Azure CLI cache
+.azure/
+
+# OS
+.DS_Store
+Thumbs.db
