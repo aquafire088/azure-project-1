@@ -15,5 +15,8 @@ status:
 test:
 	powershell -ExecutionPolicy Bypass -File scripts\test.ps1
 
+alert:
+	powershell -ExecutionPolicy Bypass -File scripts\setup-alert.ps1
+
 teardown:
 	powershell -ExecutionPolicy Bypass -File scripts\teardown.ps1

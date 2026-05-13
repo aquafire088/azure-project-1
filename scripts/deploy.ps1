@@ -3,7 +3,7 @@
 $RESOURCE_GROUP = "rg-webserver-prod"
 $LOCATION       = "canadacentral"
 $VM_NAME        = "vm-nginx-web"
-$VM_SIZE        = "Standard_B1ms"
+$VM_SIZE        = "Standard_B2ls_v2"
 $ADMIN_USER     = "azureuser"
 $IMAGE          = "Ubuntu2204"
 
