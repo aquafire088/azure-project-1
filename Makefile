@@ -15,6 +15,9 @@ status:
 test:
 	powershell -ExecutionPolicy Bypass -File scripts\test.ps1
 
+storage:
+	powershell -ExecutionPolicy Bypass -File scripts\setup-storage.ps1
+
 alert:
 	powershell -ExecutionPolicy Bypass -File scripts\setup-alert.ps1
 
